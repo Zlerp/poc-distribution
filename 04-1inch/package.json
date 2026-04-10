@@ -1,0 +1,14 @@
+{
+  "name": "poc-1inch",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "viem": "^2.41.2",
+    "merkletreejs": "^0.4.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.0"
+  }
+}

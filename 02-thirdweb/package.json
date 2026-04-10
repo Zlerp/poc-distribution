@@ -1,0 +1,17 @@
+{
+  "name": "poc-thirdweb",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "full-flow": "tsx scripts/full-flow.ts"
+  },
+  "dependencies": {
+    "thirdweb": "^5.80.0",
+    "viem": "^2.41.2",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.0"
+  }
+}
